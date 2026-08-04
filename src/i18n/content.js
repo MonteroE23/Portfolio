@@ -4,7 +4,7 @@ export const CONTENT = {
     hero: {
       eyebrow: "> hola, mi nombre es",
       roles: ["Desarrollador Backend", "Desarrollador Python", "Desarrollador Full Stack"],
-      desc: "Estudiante de Ingeniería del Software (Universidad Cenfotec) construyendo sistemas backend reales — de wearables IoT a asistentes de IA en tiempo real. Buscando práctica profesional remota.",
+      desc: "Estudiante de Ingeniería del Software en la Universidad Cenfotec, con experiencia en el desarrollo de proyectos backend que abarcan desde wearables IoT hasta asistentes de inteligencia artificial en tiempo real. Actualmente busco una oportunidad de práctica profesional",
       ctaPrimary: "Ver mi trabajo",
       ctaSecondary: "Contáctame",
     },
@@ -57,7 +57,7 @@ export const CONTENT = {
     hero: {
       eyebrow: "> hi, my name is",
       roles: ["Backend Developer", "Python Developer", "Full Stack Developer"],
-      desc: "Software Engineering student (Universidad Cenfotec) building real backend systems — from IoT wearables to real-time AI assistants. Looking for a remote internship.",
+      desc: "Software Engineering student at Universidad Cenfotec, with experience developing backend projects ranging from IoT wearables to real-time artificial intelligence assistants. Currently seeking an internship opportunity.",
       ctaPrimary: "See my work",
       ctaSecondary: "Get in touch",
     },
